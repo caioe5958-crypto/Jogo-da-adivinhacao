@@ -19,6 +19,9 @@ function verificarPalpite() {
         
         else if (palpiteNumero === numeroSecreto) {
             document.getElementById('dica').textContent = "🎉 Parabéns! Você acertou!";
+            document.getElementById('palpite').disabled = true;
+            document.querySelector('button').disabled = true;
+
         } else if (palpiteNumero > numeroSecreto) {
             document.getElementById('dica').textContent = "📉 O número secreto é MENOR";
         } else {
